@@ -1,10 +1,16 @@
-# Hey, I'm Logan 👋
+# Logan Reynoso
 
-I'm a computer science senior at UC Santa Cruz. I like building backend systems, applied AI tools, and software people can use.
+**Computer science senior at UC Santa Cruz**  
+Backend systems · Applied AI · Accessible software
 
-- **[Minima](https://github.com/Logan-Reynoso/Minima)**: An AI prompt-review tool I built at an NVIDIA × ASUS hackathon. The real interface has a demo that runs without an API key.
-- **[Concurrent HTTP server in C](projects/concurrent-http-server.md)**: A worker pool, a bounded queue, and the problem of multiple clients accessing the same file.
-- **[SlugBook](projects/slugbook.md)**: A full-stack campus community app with group feeds and browser tests.
-- **[Touching Space](projects/touching-space.md)**: Swift iOS research work on accessible map exploration for blind and low-vision users.
+I like building things I can put in someone's hands and test. At the NVIDIA × ASUS hackathon, I built Minima to let people review a rewritten AI prompt before running it. On UCSC's Touching Space research team, I work on the Swift voice flow for accessible map exploration.
 
-[POS-tagging project](projects/pos-tagger-comparison.md) · [LinkedIn](https://www.linkedin.com/in/logan-reynoso/)
+## Selected projects
+
+| Project | What I worked on |
+| :--- | :--- |
+| **[Minima ↗](https://github.com/Logan-Reynoso/Minima)** · Code + demo | Built a prompt review tool. The original interface runs locally without an API key. |
+| **[Concurrent HTTP Server ↗](projects/concurrent-http-server.md)** · Case study | Used a C worker pool, a bounded queue, and reader–writer locks to handle concurrent requests. |
+| **[SlugBook ↗](projects/slugbook.md)** · Case study | Built a campus discussion app with React, Express, and PostgreSQL; worked on sign-out and API tests. |
+
+[Touching Space research](projects/touching-space.md) · [NLP project](projects/pos-tagger-comparison.md) · [LinkedIn](https://www.linkedin.com/in/logan-reynoso/)
