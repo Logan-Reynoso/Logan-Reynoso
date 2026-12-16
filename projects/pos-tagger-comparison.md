@@ -4,4 +4,4 @@ For a team NLP project, I prepared evaluation inputs and implemented the tokeniz
 
 A fresh example illustrates the question: “We record the score” versus “The record skips.” The spelling stays the same; the grammatical role changes. A useful follow-up would check each tagger against reference annotations rather than treating agreement as accuracy.
 
-This write-up does not include course code, original evaluation sentences, or model files. The example is illustrative, not a benchmark result.
+This write-up does not distribute the original evaluation samples or model files. The example is illustrative, not a benchmark result.
