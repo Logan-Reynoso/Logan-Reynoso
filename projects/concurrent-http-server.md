@@ -4,8 +4,8 @@ I built a small HTTP server in C to learn what changes when more than one client
 
 ## What I can demonstrate
 
-During a later portfolio audit, the recovered queue completed 10,000 FIFO handoffs in each of three local runs. A separate test checked reader-writer exclusion and exact write counts in all three lock modes. These checks were on the synchronization modules, not an end-to-end test of the server. I haven't measured network throughput or verified the full recovered build outside its original course environment.
+During a later portfolio audit, the recovered queue completed 10,000 FIFO handoffs in each of three local runs. A separate test checked reader-writer exclusion and exact write counts in all three lock modes. These checks were on the synchronization modules, not an end-to-end test of the server. I haven't measured network throughput or verified the full recovered build as a standalone application.
 
 The lesson: a single successful request doesn't tell you how shared state behaves under load. The next test would be to exercise overlapping reads and writes and check that a saturated queue doesn't stall unrelated work.
 
-This is a UCSC coursework case study. It doesn't include the submission, course scaffolding, handouts, or tests.
+This write-up documents the original design. The standalone server has its own implementation and test suite.
