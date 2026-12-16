@@ -1,6 +1,6 @@
 # SlugBook: a campus community app
 
-SlugBook was my UC Santa Cruz web-development mini-project. I wanted a simple place for students to find groups, join conversations, and keep track of posts across phone and desktop screens.
+SlugBook was a full-stack project I worked on. I wanted a simple place for students to find groups, join conversations, and keep track of posts across phone and desktop screens.
 
 ## How it worked
 
@@ -10,6 +10,6 @@ I worked on sign-out and its test and iterated on the API schema. Sign-out is ea
 
 ## What I verified
 
-The final local audit recorded **106 passing tests** and **13 of 13 supplemental scenarios passing** in the course environment. Those are historical test results, not a current build or an official grade.
+The final local audit recorded **106 passing tests** and **13 of 13 supplemental scenarios passing** for the original implementation. Those are historical results, not results for the standalone version.
 
-This is a case study, not a runnable repository. It contains no course code, assignment materials, test fixtures, or screenshots.
+This write-up covers the original design and my contributions. The standalone demo uses its own implementation and sample data.
